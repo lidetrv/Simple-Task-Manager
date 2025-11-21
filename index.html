@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✅ My Task Manager</h1>
+            <p>Stay organized and get things done!</p>
+        </header>
+
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Enter a new task..." maxlength="100">
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <div class="stats">
+            <span>Total: <span id="totalTasks">0</span></span>
+            <span>Completed: <span id="completedTasks">0</span></span>
+        </div>
+
+        <div class="filters">
+            <button onclick="filterTasks('all')" class="active">All</button>
+            <button onclick="filterTasks('pending')">Pending</button>
+            <button onclick="filterTasks('completed')">Completed</button>
+        </div>
+
+        <ul id="taskList" class="task-list"></ul>
+
+        <div class="actions">
+            <button onclick="clearCompleted()" class="secondary">Clear Completed</button>
+            <button onclick="clearAll()" class="danger">Clear All</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
